@@ -27,6 +27,21 @@ h1 {
   font-size: 28px;
 }
 
+.word-art {
+  display: inline-block;
+  transform: rotate(-2deg);
+  color: #07613a;
+  background: linear-gradient(#05423b 0%, #0e7365 55%, #024738 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px #127062;
+  text-shadow: 3px 3px 0 #14a570;
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 34px;
+  letter-spacing: 1px;
+}
+
 h2 {
   margin: 26px 0 8px;
   padding-bottom: 2px;
