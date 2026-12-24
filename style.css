@@ -10,8 +10,8 @@ body {
 }
 
 header {
-  padding-bottom: 12px;
-  border-bottom: 1px solid #999;
+  padding-bottom: 10px;
+  /* border-bottom: 1px solid #999; */
   text-align: left;
 }
 
